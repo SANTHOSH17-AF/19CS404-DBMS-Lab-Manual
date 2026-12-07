@@ -1,5 +1,4 @@
 # Experiment 2: DDL Commands
-# Experiment 2: DDL Commands
 ## Name: Santhosh J
 ## Reg.no:212223060248
 ## AIM
